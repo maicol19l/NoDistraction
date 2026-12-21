@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "NoDistraction",
+  "version": "1.0.0",
+  "description": "Hide distracting short videos and social media feeds with one click.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "NoDistraction",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.youtube.com/*",
+        "*://youtube.com/*",
+        "*://www.tiktok.com/*",
+        "*://tiktok.com/*",
+        "*://www.instagram.com/*",
+        "*://instagram.com/*",
+        "*://x.com/*",
+        "*://twitter.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

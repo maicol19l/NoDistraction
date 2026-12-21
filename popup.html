@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NoDistraction</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>
+        <h1>NoDistraction</h1>
+        <p>Take back your focus.</p>
+      </div>
+    </div>
+
+    <section class="toggle-card">
+      <div>
+        <strong>Distraction blocker</strong>
+        <span id="status">Loading…</span>
+      </div>
+      <label class="switch">
+        <input id="toggle" type="checkbox" aria-label="Enable distraction blocker">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <p class="hint">When enabled, distracting feeds and short-form videos are hidden on supported sites.</p>
+    <div class="sites">
+      <span>YouTube Shorts</span><span>TikTok</span>
+      <span>Instagram posts & Reels</span><span>X / Twitter posts</span>
+    </div>
+    <footer>Changes apply to open tabs after refreshing them.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
