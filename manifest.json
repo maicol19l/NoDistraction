@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "NoDistraction",
-  "version": "1.0.0",
-  "description": "Hide distracting short videos and social media feeds with one click.",
+  "version": "1.0.1",
+  "description": "Block distracting social media feeds and stay focused.",
   "permissions": [
     "storage"
   ],

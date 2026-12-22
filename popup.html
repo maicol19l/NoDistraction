@@ -1,39 +1,84 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>NoDistraction</title>
-  <link rel="stylesheet" href="popup.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoDistraction Pro</title>
+    <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <main class="panel">
-    <div class="brand">
-      <div class="logo">N</div>
-      <div>
-        <h1>NoDistraction</h1>
-        <p>Take back your focus.</p>
-      </div>
-    </div>
 
-    <section class="toggle-card">
-      <div>
-        <strong>Distraction blocker</strong>
-        <span id="status">Loading…</span>
-      </div>
-      <label class="switch">
-        <input id="toggle" type="checkbox" aria-label="Enable distraction blocker">
-        <span class="slider"></span>
-      </label>
-    </section>
+    <main class="container">
 
-    <p class="hint">When enabled, distracting feeds and short-form videos are hidden on supported sites.</p>
-    <div class="sites">
-      <span>YouTube Shorts</span><span>TikTok</span>
-      <span>Instagram posts & Reels</span><span>X / Twitter posts</span>
-    </div>
-    <footer>Changes apply to open tabs after refreshing them.</footer>
-  </main>
-  <script src="popup.js"></script>
+        <header class="header">
+            <div class="logo">N</div>
+            <div>
+                <h1>NoDistraction</h1>
+                <p>Focus on what matters.</p>
+            </div>
+        </header>
+
+        <section class="focus-card">
+            <div class="focus-text">
+                <span class="tag">FOCUS MODE</span>
+                <h2>Take control<br>of your time.</h2>
+                <p>Reduce distractions and stay focused.</p>
+            </div>
+
+            <div class="focus-icon">✦</div>
+        </section>
+
+        <section class="control">
+            <div>
+                <h3>Distraction blocker</h3>
+                <p id="status">Focus mode is ON</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="toggle">
+                <span class="slider"></span>
+            </label>
+        </section>
+
+        <section class="sites">
+            <h3>Protected platforms</h3>
+
+            <div class="site-list">
+
+                <div class="site">
+                    <img src="icons/youtube.png" alt="YouTube">
+                    <span>YouTube</span>
+                    <span class="active">Protected</span>
+                </div>
+
+                <div class="site">
+                    <img src="icons/tiktok.png" alt="TikTok">
+                    <span>TikTok</span>
+                    <span class="active">Protected</span>
+                </div>
+
+                <div class="site">
+                    <img src="icons/instagram.png" alt="Instagram">
+                    <span>Instagram</span>
+                    <span class="active">Protected</span>
+                </div>
+
+                <div class="site">
+                    <img src="icons/x.png" alt="X">
+                    <span>X / Twitter</span>
+                    <span class="active">Protected</span>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>NO DISTRACTIONS. JUST PROGRESS.</p>
+        </footer>
+
+    </main>
+
+    <script src="popup.js"></script>
 </body>
 </html>
